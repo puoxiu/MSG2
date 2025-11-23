@@ -8,3 +8,7 @@ type Rule struct {
     Action    string `json:"action"`     // 风险动作：accept/review/reject
     Message   string `json:"message"`    // 规则触发提示
 }
+
+func (Rule) TableName() string {
+    return "rules"
+}
